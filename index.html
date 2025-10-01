@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zero‑Based Budget Plan</title>
+    <!-- Google Font for modern typography -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        /* Overall page styles */
+        body {
+            margin: 0;
+            font-family: 'Poppins', sans-serif;
+            background: linear-gradient(180deg, #fce4ec 0%, #fff 100%);
+            color: #333;
+            line-height: 1.6;
+        }
+        /* Header / Hero section */
+        header {
+            background: linear-gradient(135deg, #f8bbd0, #f48fb1);
+            color: #ffffff;
+            text-align: center;
+            padding: 60px 20px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+        }
+        header h1 {
+            margin: 0;
+            font-size: 2.5em;
+        }
+        header p {
+            margin-top: 10px;
+            font-size: 1.1em;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+        /* Card component for each cutoff */
+        .card {
+            background: #ffffff;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+            margin: 20px auto;
+            padding: 20px 24px;
+            max-width: 900px;
+        }
+        .card h2 {
+            margin-top: 0;
+            font-size: 1.4em;
+            color: #d81b60; /* dark pink for headings */
+        }
+        /* Flex layout for expense and allocation columns */
+        .flex {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+        }
+        .flex > div {
+            flex: 1 1 48%;
+            margin-bottom: 20px;
+        }
+        .flex ul {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+        .flex li {
+            padding: 4px 0;
+        }
+        .flex strong {
+            display: inline-block;
+            min-width: 160px;
+            font-weight: 600;
+        }
+        /* Summary table styling */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+        }
+        table th, table td {
+            border: 1px solid #f8bbd0;
+            padding: 8px;
+            text-align: left;
+        }
+        table th {
+            background: #f8bbd0;
+            color: #fff;
+            font-weight: 600;
+        }
+        /* Footer styling */
+        footer {
+            background: #f8bbd0;
+            color: #ffffff;
+            text-align: center;
+            padding: 20px 10px;
+        }
+        @media (max-width: 600px) {
+            .flex > div {
+                flex: 1 1 100%;
+            }
+            header h1 {
+                font-size: 2em;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Zero‑Based Budget Plan</h1>
+        <p>Budgeting timeline from <strong>Oct 15, 2025</strong> to <strong>Dec 30, 2025</strong>. Each peso is assigned a purpose to maximize financial health and align with goals.</p>
+    </header>
+
+    <!-- Oct 15, 2025 section -->
+    <section class="card">
+        <h2>Oct 15, 2025 — Net ₱22,500</h2>
+        <div class="flex">
+            <div>
+                <h3>Fixed Expenses</h3>
+                <ul>
+                    <li><strong>Food:</strong> ₱3,000</li>
+                    <li><strong>Pets:</strong> ₱1,000</li>
+                    <li><strong>Debt:</strong> ₱2,500</li>
+                    <li><strong>Fan Loan:</strong> ₱713</li>
+                    <li><strong>Electricity:</strong> ₱1,500</li>
+                    <li><strong>Kent:</strong> ₱680</li>
+                    <li><strong>Billease (regular):</strong> ₱835</li>
+                    <li><strong>Atome:</strong> ₱498</li>
+                    <li><strong>Billease Loan (Nov 3 prep):</strong> ₱791</li>
+                </ul>
+                <p><strong>Total Fixed:</strong> ₱11,517</p>
+                <p><strong>Free:</strong> ₱10,983</p>
+            </div>
+            <div>
+                <h3>Free Cash Allocations</h3>
+                <ul>
+                    <li><strong>Ronin’s Birthday:</strong> ₱1,500</li>
+                    <li><strong>Holiday:</strong> ₱1,000</li>
+                    <li><strong>Rent + Appliances:</strong> ₱2,000</li>
+                    <li><strong>iPhone:</strong> ₱2,000</li>
+                    <li><strong>Emergency:</strong> ₱2,100</li>
+                    <li><strong>Investments:</strong> ₱1,600</li>
+                    <li><strong>Dental:</strong> ₱500</li>
+                    <li><strong>House:</strong> ₱200</li>
+                    <li><strong>Car:</strong> ₱50</li>
+                    <li><strong>Education:</strong> ₱20</li>
+                    <li><strong>Solar:</strong> ₱13</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Oct 30, 2025 section -->
+    <section class="card">
+        <h2>Oct 30, 2025 — Net ₱14,500</h2>
+        <div class="flex">
+            <div>
+                <h3>Fixed Expenses</h3>
+                <ul>
+                    <li><strong>Food:</strong> ₱3,000</li>
+                    <li><strong>Pets:</strong> ₱1,000</li>
+                    <li><strong>Debt:</strong> ₱2,000</li>
+                    <li><strong>Electricity:</strong> ₱1,500</li>
+                    <li><strong>WiFi:</strong> ₱500</li>
+                    <li><strong>Billease Loan (Nov 3 balance):</strong> ₱791</li>
+                    <li><strong>Dog Grooming (quarterly):</strong> ₱1,600</li>
+                </ul>
+                <p><strong>Total Fixed:</strong> ₱10,391</p>
+                <p><strong>Free:</strong> ₱4,109</p>
+            </div>
+            <div>
+                <h3>Free Cash Allocations</h3>
+                <ul>
+                    <li><strong>Holiday:</strong> ₱1,400</li>
+                    <li><strong>Rent + Appliances:</strong> ₱1,800</li>
+                    <li><strong>iPhone:</strong> ₱400</li>
+                    <li><strong>Emergency:</strong> ₱300</li>
+                    <li><strong>Dental:</strong> ₱100</li>
+                    <li><strong>House:</strong> ₱60</li>
+                    <li><strong>Car:</strong> ₱20</li>
+                    <li><strong>Education:</strong> ₱15</li>
+                    <li><strong>Solar:</strong> ₱14</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Nov 15, 2025 section -->
+    <section class="card">
+        <h2>Nov 15, 2025 — Net ₱45,500</h2>
+        <div class="flex">
+            <div>
+                <h3>Fixed Expenses</h3>
+                <ul>
+                    <li><strong>Food:</strong> ₱3,000</li>
+                    <li><strong>Pets:</strong> ₱1,000</li>
+                    <li><strong>Debt:</strong> ₱2,000</li>
+                    <li><strong>Electricity:</strong> ₱1,500</li>
+                    <li><strong>Kent:</strong> ₱680</li>
+                    <li><strong>Billease (regular):</strong> ₱835</li>
+                    <li><strong>Atome:</strong> ₱709</li>
+                    <li><strong>Billease Loan (Dec 3 prep):</strong> ₱791</li>
+                </ul>
+                <p><strong>Total Fixed:</strong> ₱10,515</p>
+                <p><strong>Free:</strong> ₱34,985</p>
+            </div>
+            <div>
+                <h3>Free Cash Allocations</h3>
+                <ul>
+                    <li><strong>Kerven’s Birthday:</strong> ₱2,500</li>
+                    <li><strong>Holiday:</strong> ₱3,000</li>
+                    <li><strong>Rent + Appliances:</strong> ₱10,000</li>
+                    <li><strong>iPhone:</strong> ₱6,000</li>
+                    <li><strong>Emergency:</strong> ₱7,000</li>
+                    <li><strong>Investments:</strong> ₱3,500</li>
+                    <li><strong>Dental:</strong> ₱2,000</li>
+                    <li><strong>House:</strong> ₱700</li>
+                    <li><strong>Car:</strong> ₱200</li>
+                    <li><strong>Education:</strong> ₱70</li>
+                    <li><strong>Solar:</strong> ₱15</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Nov 30, 2025 section -->
+    <section class="card">
+        <h2>Nov 30, 2025 — Net ₱19,500</h2>
+        <div class="flex">
+            <div>
+                <h3>Fixed Expenses</h3>
+                <ul>
+                    <li><strong>Food:</strong> ₱3,000</li>
+                    <li><strong>Pets:</strong> ₱1,000</li>
+                    <li><strong>Debt:</strong> ₱2,000</li>
+                    <li><strong>Electricity:</strong> ₱1,500</li>
+                    <li><strong>WiFi:</strong> ₱500</li>
+                    <li><strong>Billease Loan (Dec 3 balance):</strong> ₱791</li>
+                </ul>
+                <p><strong>Total Fixed:</strong> ₱8,791</p>
+                <p><strong>Free:</strong> ₱10,709</p>
+            </div>
+            <div>
+                <h3>Free Cash Allocations</h3>
+                <ul>
+                    <li><strong>Holiday:</strong> ₱2,300</li>
+                    <li><strong>Rent + Appliances:</strong> ₱4,200</li>
+                    <li><strong>iPhone:</strong> ₱2,000</li>
+                    <li><strong>Emergency:</strong> ₱1,300</li>
+                    <li><strong>Investments:</strong> ₱500</li>
+                    <li><strong>Dental:</strong> ₱300</li>
+                    <li><strong>House:</strong> ₱80</li>
+                    <li><strong>Car:</strong> ₱20</li>
+                    <li><strong>Education:</strong> ₱6</li>
+                    <li><strong>Solar:</strong> ₱3</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Dec 15, 2025 section -->
+    <section class="card">
+        <h2>Dec 15, 2025 — Net ₱17,500</h2>
+        <div class="flex">
+            <div>
+                <h3>Fixed Expenses</h3>
+                <ul>
+                    <li><strong>Food:</strong> ₱3,000</li>
+                    <li><strong>Pets:</strong> ₱1,000</li>
+                    <li><strong>Debt:</strong> ₱2,000</li>
+                    <li><strong>Electricity:</strong> ₱1,500</li>
+                    <li><strong>Kent:</strong> ₱680</li>
+                    <li><strong>Billease (regular):</strong> ₱835</li>
+                    <li><strong>Atome:</strong> ₱709</li>
+                    <li><strong>Billease Loan (Jan 3 prep):</strong> ₱791</li>
+                </ul>
+                <p><strong>Total Fixed:</strong> ₱10,515</p>
+                <p><strong>Free:</strong> ₱6,985</p>
+            </div>
+            <div>
+                <h3>Free Cash Allocations</h3>
+                <ul>
+                    <li><strong>Rent + Appliances:</strong> ₱4,600</li>
+                    <li><strong>iPhone:</strong> ₱1,500</li>
+                    <li><strong>Emergency:</strong> ₱500</li>
+                    <li><strong>Investments:</strong> ₱200</li>
+                    <li><strong>Dental:</strong> ₱120</li>
+                    <li><strong>House:</strong> ₱40</li>
+                    <li><strong>Car:</strong> ₱15</li>
+                    <li><strong>Education:</strong> ₱5</li>
+                    <li><strong>Solar:</strong> ₱5</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Dec 30, 2025 section -->
+    <section class="card">
+        <h2>Dec 30, 2025 — Net ₱14,500</h2>
+        <div class="flex">
+            <div>
+                <h3>Fixed Expenses</h3>
+                <ul>
+                    <li><strong>Food:</strong> ₱3,000</li>
+                    <li><strong>Pets:</strong> ₱1,000</li>
+                    <li><strong>Debt:</strong> ₱2,000</li>
+                    <li><strong>Electricity:</strong> ₱1,500</li>
+                    <li><strong>WiFi:</strong> ₱500</li>
+                    <li><strong>Billease Loan (Jan 3 balance):</strong> ₱791</li>
+                </ul>
+                <p><strong>Total Fixed:</strong> ₱8,791</p>
+                <p><strong>Free:</strong> ₱5,709</p>
+            </div>
+            <div>
+                <h3>Free Cash Allocations</h3>
+                <ul>
+                    <li><strong>iPhone:</strong> ₱3,100</li>
+                    <li><strong>Emergency:</strong> ₱1,500</li>
+                    <li><strong>Investments:</strong> ₱800</li>
+                    <li><strong>Dental:</strong> ₱200</li>
+                    <li><strong>House:</strong> ₱70</li>
+                    <li><strong>Car:</strong> ₱20</li>
+                    <li><strong>Education:</strong> ₱12</li>
+                    <li><strong>Solar:</strong> ₱7</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Summary section -->
+    <section class="card">
+        <h2>Fund Totals by End of Dec 30, 2025</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>Fund</th>
+                    <th>Amount</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr><td>Holiday Fund</td><td>₱10,000 (capped)</td></tr>
+                <tr><td>Rent + Appliances</td><td>₱25,000 (capped)</td></tr>
+                <tr><td>iPhone Fund</td><td>₱15,000 (capped)</td></tr>
+                <tr><td>Emergency Fund</td><td>≈₱12,700</td></tr>
+                <tr><td>Investments</td><td>≈₱6,600</td></tr>
+                <tr><td>Dental Fund</td><td>≈₱3,720</td></tr>
+                <tr><td>House Fund</td><td>≈₱3,950</td></tr>
+                <tr><td>Car Fund</td><td>≈₱1,345</td></tr>
+                <tr><td>Education Fund</td><td>≈₱408</td></tr>
+                <tr><td>Solar Fund</td><td>≈₱147</td></tr>
+            </tbody>
+        </table>
+        <p>Both birthdays (Ronin &amp; Kerven) and quarterly dog grooming were fully funded while preserving capped goals.</p>
+    </section>
+
+    <footer>
+        &copy; 2025 Personal Budget Plan — Designed with a minimalist pink theme inspired by <em>Softy Pinké</em> template
+    </footer>
+</body>
+</html>
